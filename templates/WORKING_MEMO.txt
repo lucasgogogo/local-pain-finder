@@ -1,0 +1,17 @@
+{{TARGET_AREA}} Pain Finder — Working Memo
+========================================
+
+Project started: {{TODAY}}
+Owner: {{OWNER_NAME}}
+First cycle: {{CYCLE_PERIOD}}
+
+Day-to-day notes go here. Format: date + bullets.
+This file is for short-lived working notes (current debugging, next-step
+thinking, things to remember). Long-term decisions go to docs/decisions/.
+
+----------------------------------------------------------------
+{{TODAY}}
+----------------------------------------------------------------
+- Project bootstrapped from local-pain-finder skill
+- Need to customize docs/CHANNELS.md with {{TARGET_AREA}}-specific channels before starting Task 01
+- Reading order: AGENTS.md → PRODUCT_SCOPE → GOLDEN_PRINCIPLES → CHANNELS → PRD → first milestone → first task

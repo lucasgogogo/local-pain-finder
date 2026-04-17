@@ -1,0 +1,33 @@
+# Per-project working state — never commit
+# (the template starter at templates/WORKING_MEMO.txt is whitelisted below)
+WORKING_MEMO.txt
+WORKING_MEMO_*.txt
+!templates/WORKING_MEMO.txt
+
+# Per-cycle raw collected data (contains anonymized but still potentially sensitive content)
+data/raw/
+data/processed/
+
+# Per-project bootstrapped instances (when this skill scaffolds into a real project,
+# users should keep that project in its own repo, not inside this skill repo)
+projects/
+instances/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local secrets / credentials (should never appear here, but defense in depth)
+.env
+.env.*
+*.pem
+*.key
+service_account_*.json
+credentials*.json
